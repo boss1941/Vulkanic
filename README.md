@@ -8,6 +8,6 @@ But something is different this time...
 
 **Sometimes, you're being watched. And this time, he will not (can't) be removed.**
 
-<img width="1256" height="676" alt="image" src="https://github.com/user-attachments/assets/88145eff-6086-4d4a-8790-0b95279f85ab" />
+<img width="1256" height="676" alt="Screenshot 2026-12-31 at 11 35 21" src="https://github.com/user-attachments/assets/dc819e14-d76d-443f-b12e-4153e1b937b9" />
 
 An independent hobby project developed for experimentation, creativity and the love of game development. Not a commercial product.
